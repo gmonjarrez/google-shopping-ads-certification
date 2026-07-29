@@ -1,0 +1,34 @@
+---
+title: "Google Shopping Ads Certification – Final Application Summary"
+author: "Georgia Monjarrez"
+format:
+  html:
+    embed-resources: true
+    toc: true
+editor: visual
+---
+
+## Certification Proof
+
+![Google Shopping Ads certification completion proof](images/certification-proof.png)
+
+## Application Summary
+
+Completing the Google Shopping Ads Certification gave me a stronger understanding of how retailers can use Google’s advertising ecosystem to increase product visibility, improve customer experiences, and drive measurable business results. The three concepts I found most valuable were understanding the differences between Standard Shopping and Performance Max campaigns, learning how Google Merchant Center supports Shopping ads, and recognizing the importance of omnichannel retail strategies.
+
+One of my biggest takeaways was learning how Performance Max campaigns use artificial intelligence to optimize advertising across Google’s platforms, including Search, Shopping, YouTube, Display, Gmail, Discover, and Maps. Performance Max can allocate the campaign budget across these channels based on performance without requiring a separate campaign for each one. In contrast, Standard Shopping campaigns provide advertisers with more direct control over campaign structure, bidding, negative keywords, and product groups. Understanding the advantages of each campaign type will help me make better advertising decisions in future marketing roles.
+
+The certification also helped me understand how Google Merchant Center serves as the foundation for Shopping ads. Merchant Center manages the product information that Google uses to determine when and where products appear. Accurate attributes, including product titles, prices, images, availability, and landing page information are essential. Incorrect or inconsistent information may cause products to be disapproved and can reduce shoppers’ trust in both the retailer and Google. This reinforced the importance of maintaining an accurate, current product feed.
+
+I applied this knowledge to the CPP Farm Store group project by helping develop the campaign strategy, performance indicators, and optimization recommendations. Our strategy considered how Shopping ads could connect the Farm Store’s online presence with its physical location. Customers could discover products online, visit the store, or potentially use services such as online ordering and in-store pickup. This type of omnichannel approach can create a more convenient and consistent customer experience.
+
+For campaign measurement, I recommended monitoring click through rate, conversion rate, product page views, add to cart rate, return on ad spend, and in-store visits when available. I also recommended testing creative assets, identifying top performing products, improving landing pages, adjusting budgets according to performance, and regularly updating product information. These actions would help the Farm Store use campaign data to improve results over time.
+
+After completing the certification, I feel more confident discussing Google Shopping ads, Merchant Center, Performance Max, Standard Shopping campaigns, product feeds, bidding strategies, and omnichannel marketing. I better understand how product data influences ad delivery and how campaign goals influence bidding and optimization decisions.
+
+I would list the Google Shopping Ads Certification (Google Skillshop) in the Certifications section of my résumé and LinkedIn profile. I would also highlight skills in Google Merchant Center, Performance Max, Standard Shopping, product feed optimization, retail media, and omnichannel strategy. Combined with the CPP Farm Store project, the certification demonstrates that I can apply digital advertising concepts to a real business situation.
+
+## Appendix
+
+-   [GitHub Repository](https://github.com/gmonjarrez/google-shopping-ads-certification)
+-   [Published GitHub Pages Website](https://gmonjarrez.github.io/google-shopping-ads-certification/)
